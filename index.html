@@ -22,7 +22,7 @@
   .top-nav a:hover:after,.top-nav a[aria-current=page]:after{transform:scaleX(1)}
   .theme-toggle{position:absolute;right:clamp(18px,5vw,76px);top:0;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--ink);background:var(--glass);cursor:pointer;font-size:18px;transition:transform .25s,background .5s;pointer-events:auto}
   .theme-toggle:hover{transform:rotate(-12deg) scale(1.04)}
-  .hero{position:relative;min-height:100svh;overflow:hidden;display:flex;align-items:center;padding:110px clamp(24px,7vw,104px) 90px}
+  .hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:center;padding:110px clamp(24px,7vw,104px) 90px}
   .hero-bg{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;background-size:cover;background-position:center;pointer-events:none;transition:opacity 1.1s ease}
   .hero-bg.day{background-image:url();opacity:1}
   .hero-bg.night{background-image:url();opacity:0}
@@ -223,6 +223,16 @@
     .project-carousel{grid-template-columns:40px minmax(0,1fr) 40px;gap:4px}.projects .project{flex-basis:100%;min-height:240px;padding:19px}
     .project-arrow{width:40px}.project-arrow svg{width:32px;height:32px}
     .contact-methods{gap:8px}.contact-method{min-height:56px;gap:7px;padding:10px;font-size:11px}
+  }
+  @media(max-height:500px) and (orientation:landscape){
+    .hero{min-height:100vh;min-height:100svh;padding:60px clamp(24px,6vw,80px) 44px}
+    .hero-copy{translate:0}
+    .eyebrow{margin-bottom:14px}
+    h1{font-size:clamp(52px,7vw,76px)}
+    .role{margin-top:12px}
+    .summary{margin-top:10px;font-size:15px;line-height:1.5}
+    .actions{margin-top:16px}
+    .hero-caption{right:clamp(24px,6vw,80px);bottom:14px}
   }
   @media(prefers-reduced-motion:reduce){
     *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
